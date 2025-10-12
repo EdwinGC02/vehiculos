@@ -1,4 +1,4 @@
----------------------------------------------------------
+=========================================================
 README - Proyecto Vehículos Parte 2
 Autores: Edwin Gelvez y Joan Bernal
 Fecha de creación: 05/09/2025
@@ -87,7 +87,7 @@ REQUISITOS:
  - Apache NetBeans IDE 23
  - JDK 23
  - MySQL Server 8.0 o superior
- - Servidor Jakarta EE (GlassFish, Payara o TomEE)
+ - Servidor Jakarta EE (GlassFish)
  - Driver JDBC MySQL Connector/J
 
 PASOS DE CONFIGURACIÓN:
@@ -128,8 +128,6 @@ PASOS DE CONFIGURACIÓN:
     - Eliminar vehículo
 
 ---------------------------------------------------------
-
-
 6. REGLAS DE NEGOCIO IMPLEMENTADAS
 ---------------------------------------------------------
 1. No permitir agregar vehículos con placa duplicada.
@@ -143,8 +141,6 @@ PASOS DE CONFIGURACIÓN:
 8. No se puede eliminar vehículos del propietario “Administrador”.
 
 ---------------------------------------------------------
-
-
 7. AUTORES
 ---------------------------------------------------------
 Proyecto desarrollado por:
@@ -153,7 +149,7 @@ Proyecto desarrollado por:
 
 Curso: Desarrollo Empresarial en Java EE  
 Docente: Ing. Genner Andrés Carrillo  
-Institución: [Agregar nombre de la institución]
+Institución: UNIDADES TECNOLÓGICAS DE SANTANDER
 
 ---------------------------------------------------------
 FIN DEL DOCUMENTO
